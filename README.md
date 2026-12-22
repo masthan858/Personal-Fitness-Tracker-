@@ -1,10 +1,10 @@
-Personal Fitness, Workout & Health Trend Tracker
+# Personal Fitness, Workout & Health Trend Tracker
 
-Project Description
+## Project Description
 
 The Personal Fitness, Workout & Health Trend Tracker is a Python-based application developed using Streamlit. It helps users monitor their fitness activities, workouts, diet, water intake, and health progress.
 
-Features
+## Features
 
 - User Registration and Login
 - Personal Details Management
@@ -18,7 +18,7 @@ Features
 - Charts and Graphs
 - Fitness Reports
 
-Technologies Used
+## Technologies Used
 
 - Python
 - Streamlit
@@ -26,22 +26,22 @@ Technologies Used
 - Matplotlib
 - SQLite Database
 
-Installation
+## Installation
 
 Install the required libraries:
 
 pip install -r requirements.txt
 
-Run the Application
+## Run the Application
 
 streamlit run app.py
 
-Project Files
+## Project Files
 
 - "app.py" – Main application source code
 - "requirements.txt" – Required Python libraries
 - "README.md" – Project documentation
 
-Conclusion
+## Conclusion
 
 This project helps users maintain their fitness records and understand their health and workout progress through a simple and user-friendly application.
